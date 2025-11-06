@@ -1,0 +1,28 @@
+# Video files
+*.mp4
+*.avi
+*.mov
+*.mkv
+
+# Documents
+*.pdf
+*.docx
+*.txt
+
+# Archives
+*.zip
+*.rar
+*.7z
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Images (keeping only necessary ones in img folder)
+# *.jpg
+# *.png
+# *.gif
